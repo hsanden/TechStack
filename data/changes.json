@@ -2236,5 +2236,415 @@
   "removed": [
    "Google Tag Manager"
   ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "na-kd.com",
+  "added": [
+   "Klaviyo",
+   "Raygun",
+   "TikTok Pixel",
+   "Tradedoubler"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "ellos.se",
+  "added": [],
+  "removed": [
+   "Bloomreach Engagement",
+   "Google Analytics",
+   "Mouseflow",
+   "Criteo",
+   "Impact",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Pinterest Tag",
+   "Snap Pixel",
+   "TikTok Pixel"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "bjornborg.com",
+  "added": [],
+  "removed": [
+   "Flowbox",
+   "Zendesk"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "etonshirts.com",
+  "added": [],
+  "removed": [
+   "Klarna",
+   "PayPal"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "mq.se",
+  "added": [
+   "Triggerbee"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "happysocks.com",
+  "added": [],
+  "removed": [
+   "Emarsys",
+   "Microsoft Clarity",
+   "Mixpanel"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "nk.se",
+  "added": [
+   "Swish"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "vinted.se",
+  "added": [
+   "Swish"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "sneakersnstuff.com",
+  "added": [],
+  "removed": [
+   "TikTok Pixel"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "scorett.se",
+  "added": [
+   "Jetshop",
+   "Voyado",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Pinterest Tag",
+   "Snap Pixel",
+   "TikTok Pixel"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "apoteket.se",
+  "added": [
+   "Contentsquare"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "kronansapotek.se",
+  "added": [
+   "Microsoft Ads"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "netonnet.se",
+  "added": [],
+  "removed": [
+   "Resurs Bank"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "komplett.se",
+  "added": [
+   "Contentful"
+  ],
+  "removed": [
+   "Umbraco"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "dustin.se",
+  "added": [
+   "Google Tag Manager"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "kjell.com",
+  "added": [
+   "Hotjar"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "clasohlson.com",
+  "added": [],
+  "removed": [
+   "Google Analytics",
+   "Google Ads"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "power.se",
+  "added": [
+   "Frosmo",
+   "Bloomreach Engagement",
+   "Voyado",
+   "Google Ads",
+   "Meta Pixel",
+   "Snap Pixel",
+   "TikTok Pixel"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "cyberphoto.se",
+  "added": [],
+  "removed": [
+   "PrestaShop"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "teknikdelar.se",
+  "added": [
+   "Bubbi",
+   "Klaviyo",
+   "Google Ads",
+   "Meta Pixel"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "ikea.com",
+  "added": [],
+  "removed": [
+   "Bambuser",
+   "Contentsquare",
+   "Google Analytics",
+   "Adform",
+   "Adtraction",
+   "Google Ads",
+   "Meta Pixel",
+   "Pinterest Tag",
+   "Snap Pixel"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "mio.se",
+  "added": [],
+  "removed": [
+   "Google Analytics"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "rum21.se",
+  "added": [],
+  "removed": [
+   "Adyen",
+   "Apple Pay",
+   "Trustly"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "chilli.se",
+  "added": [
+   "Flowbox"
+  ],
+  "removed": [
+   "Contentsquare",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Pinterest Tag"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "nordicnest.se",
+  "added": [
+   "Triggerbee"
+  ],
+  "removed": [
+   "Google Analytics"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "granit.com",
+  "added": [
+   "Testfreaks"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "cervera.se",
+  "added": [],
+  "removed": [
+   "Redeal",
+   "Hotjar"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "normal.se",
+  "added": [
+   "Google Ads"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "byggmax.se",
+  "added": [
+   "Bubbi"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "biltema.se",
+  "added": [
+   "Meta Pixel",
+   "TikTok Pixel"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "bygghemma.se",
+  "added": [],
+  "removed": [
+   "Bubbi",
+   "Constructor.io",
+   "Redeal",
+   "Voyado",
+   "Microsoft Clarity",
+   "Google Ads",
+   "Meta Pixel",
+   "Microsoft Ads"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "plantagen.se",
+  "added": [
+   "Klarna",
+   "Nets / Nexi"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "intersport.se",
+  "added": [
+   "Voyado",
+   "Google Analytics",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "TikTok Pixel"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "outnorth.com",
+  "added": [],
+  "removed": [
+   "Triggerbee"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "naturkompaniet.se",
+  "added": [],
+  "removed": [
+   "Bubbi",
+   "Voyado"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "bagarenochkocken.se",
+  "added": [],
+  "removed": [
+   "Google Ads",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Pinterest Tag",
+   "TikTok Pixel"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "br.se",
+  "added": [],
+  "removed": [
+   "Google Analytics",
+   "Microsoft Clarity",
+   "Google Ads",
+   "Microsoft Ads"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "smartphoto.se",
+  "added": [
+   "Adtraction"
+  ],
+  "removed": [
+   "Meta Pixel"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "ifolor.se",
+  "added": [
+   "Braze",
+   "Google Analytics",
+   "Google Ads",
+   "Meta Pixel",
+   "Microsoft Ads"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "cdon.se",
+  "added": [],
+  "removed": [
+   "WordPress"
+  ]
+ },
+ {
+  "date": "2026-12-07T13:49:53.998Z",
+  "domain": "arkenzoo.se",
+  "added": [
+   "Bubbi",
+   "Microsoft Clarity",
+   "Adform",
+   "Microsoft Ads"
+  ],
+  "removed": []
  }
 ]
