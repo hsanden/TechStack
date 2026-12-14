@@ -2646,5 +2646,423 @@
    "Microsoft Ads"
   ],
   "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "na-kd.com",
+  "added": [
+   "Kustom"
+  ],
+  "removed": [
+   "Klaviyo",
+   "Raygun",
+   "Meta Pixel",
+   "TikTok Pixel",
+   "Tradedoubler"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "ellos.se",
+  "added": [
+   "Bloomreach Engagement",
+   "Google Analytics",
+   "Mouseflow",
+   "Criteo",
+   "Impact",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Pinterest Tag",
+   "Snap Pixel",
+   "TikTok Pixel"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "nudiejeans.com",
+  "added": [],
+  "removed": [
+   "Testfreaks"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "etonshirts.com",
+  "added": [
+   "Apple Pay",
+   "Google Pay"
+  ],
+  "removed": [
+   "Microsoft Clarity",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Pinterest Tag",
+   "TikTok Pixel"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "scorett.se",
+  "added": [],
+  "removed": [
+   "Jetshop"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "bangerhead.se",
+  "added": [],
+  "removed": [
+   "Hello Retail"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "synsam.se",
+  "added": [],
+  "removed": [
+   "Bubbi",
+   "Google Analytics",
+   "Hotjar",
+   "Adform",
+   "Google Ads",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Puzzel"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "specsavers.se",
+  "added": [
+   "Algolia",
+   "Bloomreach Engagement"
+  ],
+  "removed": [
+   "Drupal"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "apoteket.se",
+  "added": [],
+  "removed": [
+   "Contentsquare"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "komplett.se",
+  "added": [
+   "Microsoft Clarity"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "dustin.se",
+  "added": [],
+  "removed": [
+   "Google Tag Manager"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "power.se",
+  "added": [
+   "Teamtailor"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "cyberphoto.se",
+  "added": [],
+  "removed": [
+   "Snowplow"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "teknikdelar.se",
+  "added": [
+   "Testfreaks"
+  ],
+  "removed": [
+   "Bubbi",
+   "Klaviyo",
+   "Google Ads",
+   "Meta Pixel"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "furniturebox.se",
+  "added": [
+   "Meta Pixel",
+   "Microsoft Ads"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "chilli.se",
+  "added": [
+   "Contentsquare",
+   "Meta Pixel",
+   "Microsoft Ads",
+   "Pinterest Tag"
+  ],
+  "removed": [
+   "Flowbox"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "nordicnest.se",
+  "added": [],
+  "removed": [
+   "Triggerbee"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "hemtex.se",
+  "added": [],
+  "removed": [
+   "Google Analytics"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "lagerhaus.se",
+  "added": [],
+  "removed": [
+   "Triggerbee",
+   "Hotjar",
+   "Microsoft Ads",
+   "Pinterest Tag",
+   "Snap Pixel",
+   "TikTok Pixel",
+   "Tradedoubler"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "granit.com",
+  "added": [],
+  "removed": [
+   "Redeal",
+   "Google Analytics",
+   "Hotjar",
+   "Google Ads",
+   "Meta Pixel",
+   "Testfreaks"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "cervera.se",
+  "added": [],
+  "removed": [
+   "Triggerbee"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "kitchentime.se",
+  "added": [],
+  "removed": [
+   "Triggerbee"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "lannamobler.se",
+  "added": [
+   "Microsoft Clarity"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "blomsterlandet.se",
+  "added": [
+   "Storyblok",
+   "Contentsquare",
+   "Google Ads",
+   "Meta Pixel",
+   "Pinterest Tag"
+  ],
+  "removed": [
+   "Azure Application Insights",
+   "Microsoft Clarity"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "outnorth.com",
+  "added": [
+   "Triggerbee"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "naturkompaniet.se",
+  "added": [
+   "Bubbi",
+   "Voyado"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "sportson.se",
+  "added": [],
+  "removed": [
+   "Klarna"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "proteinbolaget.se",
+  "added": [],
+  "removed": [
+   "Zendesk"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "ica.se",
+  "added": [
+   "Hotjar",
+   "OneTrust",
+   "VWO"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "coop.se",
+  "added": [
+   "Trygg E-handel"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "lekmer.se",
+  "added": [],
+  "removed": [
+   "Klarna"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "jollyroom.se",
+  "added": [
+   "Avarda"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "babyland.se",
+  "added": [
+   "Google Ads"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "babyshop.com",
+  "added": [],
+  "removed": [
+   "Norce",
+   "Klarna"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "discshop.se",
+  "added": [],
+  "removed": [
+   "Voyado"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "spelexperten.com",
+  "added": [
+   "Apple Pay",
+   "Google Pay",
+   "Walley"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "smartphoto.se",
+  "added": [],
+  "removed": [
+   "Adtraction"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "ifolor.se",
+  "added": [
+   "Apple Pay",
+   "Google Pay"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "cdon.se",
+  "added": [
+   "WordPress"
+  ],
+  "removed": []
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "wish.com",
+  "added": [
+   "Shopify",
+   "Apple Pay"
+  ],
+  "removed": [
+   "Adyen",
+   "Klarna",
+   "Google Analytics",
+   "Google Tag Manager",
+   "Google Ads",
+   "Impact",
+   "Microsoft Ads",
+   "Pinterest Tag",
+   "TikTok Pixel",
+   "TrustArc"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "zoo.se",
+  "added": [],
+  "removed": [
+   "Klarna",
+   "Swish",
+   "Google Ads"
+  ]
+ },
+ {
+  "date": "2026-12-14T19:37:19.216Z",
+  "domain": "vetzoo.se",
+  "added": [],
+  "removed": [
+   "Trygg E-handel"
+  ]
  }
 ]
